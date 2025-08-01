@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gooper</title>
+  <link rel="icon" type="image/x-icon" href="assets/Gooper Grande 1.png" />
+  <meta name="description" content="É um jogo que busca reviver elementos do jogo retrô." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="#gooper">
+          <img src="assets/logo.png" alt="Logo do Gooper" />
+        </a>
+      </div>
+      <a href="#gooper">Gooper</a>
+      <a href="#historia">História</a>
+      <a href="#personagens">Personagens</a>
+      <a href="#como-jogar">Como Jogar</a>
+      <a href="#sobre-nos">Sobre Nós</a>
+    </nav>
+  </header>
+
+  <section id="gooper" class="secao gooper">
+    <div class="conteudo" data-animar>
+      <h1>Gooper</h1>
+      <div class="botao-container">
+        <a href="#historia" class="botao">Play Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="historia" class="secao historia" data-animar="">
+    <div class="conteudo">
+      <h2>História</h2>
+      <p>No mágico mundo de Arkai, quatro elementos coexistem e o equilíbrio permanece, diversas criaturas de fogo em seus lares vulcânicos e bestas aquáticas que nadam livremente mantêm seu domínio, distinto de cada um.</p>
+      <p>Do mesmo jeito também, são os animais que vivem na terra e os humanos nos ares, capazes de se sustentar e manter tal igualdade entre cada elemento.</p>
+      <p>Porém, lendas antigas dizem que um poder carmesim denominado Nox, vindo de um meteoro das estrelas, se instaurou em Arkai e, adormecido, está absorvendo energia para um propósito desconhecido.</p>
+      <p>Da mesma rocha espacial, sai um pequeno slime sem nome e então, na floresta do elemento terra, a pequena mancha verde começa sua aventura.</p>
+    </div>
+  </section>
+
+  <section id="personagens" class="secao personagens" data-animar="">
+    <h2>Personagens</h2>
+    <div class="slider-container">
+      <button class="arrow left" onclick="prevSlide()">‹</button>
+      <div class="slider-track" id="sliderTrack">
+
+        <div class="card-personagem">
+          <div class="foto em-criacao">
+            <span>Em Breve</span>
+          </div>
+          <div class="info">
+            <h3>Gooper, O Slime</h3>
+            <p>Desde que caiu em Arkai e iniciou sua jornada, esse pequenino tem tido lembranças fragmentadas e misteriosas que remetem à sua possível origem enigmática. [...]</p>
+          </div>
+        </div>
+
+        <div class="card-personagem">
+          <div class="foto em-criacao">
+            <span>Em Breve</span>
+          </div>
+          <div class="info">
+            <h3>Brotus, O Golem Guardião</h3>
+            <p>Na verdadeira entrada da floresta, há um Golem feito de rochas e uma curiosa energia azul no peito criado com o objetivo de ser o guardião e a sentinela dos portões de Aranditas. [...]</p>
+          </div>
+        </div>
+
+        <div class="card-personagem">
+          <div class="foto em-criacao">
+            <span>Em Breve</span>
+          </div>
+          <div class="info">
+            <h3>Destenos Bellatorum, A Valquíria Exilada</h3>
+            <p>Destenos é uma valquíria excepcional e bem treinada em combate que habitava no Reino de vento, também chamado de Aérius. [...]</p>
+          </div>
+        </div>
+
+        <div class="card-personagem">
+          <div class="foto em-criacao">
+            <span>Em Breve</span>
+          </div>
+          <div class="info">
+            <h3>Mark Turing, O Tecnólogo</h3>
+            <p>Mark é um experiente entusiasta da tecnologia que sempre foi fissurado por assuntos que envolvam a eletrônica, física, cálculos e derivados. [...]</p>
+          </div>
+        </div>
+
+        <div class="card-personagem">
+          <div class="foto em-criacao">
+            <span>Em Breve</span>
+          </div>
+          <div class="info">
+            <h3>Emmett Tesla, O Cientista</h3>
+            <p>Antes de viver no berço da tecnologia nos ares, os Ventaris (povo de aérius) viviam na densa selva de Aranditas. [...]</p>
+          </div>
+        </div>
+
+        <div class="card-personagem">
+          <div class="foto em-criacao">
+            <span>Em Breve</span>
+          </div>
+          <div class="info">
+            <h3>Ryuuji, O Samurai</h3>
+            <p>“Ryuu" significa "dragão", e muitas lendas japonesas ligam os dragões à água e rios. Ele possui esse nome pois seus movimentos com sua katana são leves e poderosos assim como um dragão e ele habita no Reino aquático mais conhecido como Hydromizu. Usa um chapéu de palha, uma katana com uma serpente marinha desenhada na lâmina, uma roupa estilo yukata com padrões de ondas nas cores azul claro, azul escuro e branco, além de chinelos de madeira. Ele tem cabelos negros, olhos pretos e pele branca.</p>
+          </div>
+        </div>
+
+        <div class="card-personagem">
+          <div class="foto em-criacao">
+            <span>Em Breve</span>
+          </div>
+          <div class="info">
+            <h3>Tenumbros, O Corruptor</h3>
+            <p>ERRO: PERSONAGEM NÃO ENCONTRADO, ÁRQUIVO CORROMPIDO.</p>
+          </div>
+        </div>
+
+      </div>
+      <button class="arrow right" onclick="nextSlide()">›</button>
+      <button class="arrow left" onclick="prevSlide()">‹</button>
+      <div class="pagination" id="pagination"></div>
+    </div>
+  </section>
+
+  <section id="como-jogar" class="secao como-jogar" data-animar>
+    <div class="conteudo">
+      <h2>Como Jogar?</h2>
+      <div class="passos-jogo">
+        <div class="passo">
+          <div class="icone">🎮</div>
+          <h3>1. Controle o Gooper</h3>
+          <p>Mova seu slime pelas regiões usando o teclado. Pule, corra e explore Arkai!</p>
+        </div>
+        <div class="passo">
+          <div class="icone">⚔️</div>
+          <h3>2. Derrote inimigos</h3>
+          <p>Use poderes elementais para lutar contra criaturas e restaurar o equilíbrio.</p>
+        </div>
+        <div class="passo">
+          <div class="icone">🌍</div>
+          <h3>3. Descubra Arkai</h3>
+          <p>Encontre segredos, desbloqueie aliados e avance nas lendas antigas do mundo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-nos" class="secao sobre-nos" data-animar>
+    <div class="conteudo">
+      <h2>Sobre Nós</h2>
+      <div class="depoimentos">
+        <div class="depoimento">
+          <p>
+            “Lorem ipsum dolor sit amet, consectetur adipiscing elit. Criar o Gooper tem sido uma jornada cheia de descobertas e aprendizados.”
+          </p>
+        </div>
+        <div class="depoimento">
+          <p>
+            “Vivamus efficitur ligula non nisi aliquet, quis pulvinar lorem blandit. Cada detalhe do jogo reflete nossa dedicação.”
+          </p>
+        </div>
+        <div class="depoimento">
+          <p>
+            “Integer accumsan ex sit amet lectus interdum, sed lobortis sapien iaculis. Ver esse mundo ganhando vida é mágico.”
+          </p>
+        </div>
+        <div class="depoimento">
+          <p>
+            “Suspendisse vitae magna sit amet nisl vulputate bibendum. Mesmo com desafios técnicos, seguimos com paixão.”
+          </p>
+        </div>
+        <div class="depoimento">
+          <p>
+            “Nunc scelerisque justo non risus posuere fermentum. O universo de Arkai nos inspira todos os dias a continuar.”
+          </p>
+        </div>
+        <div class="depoimento">
+          <p>
+            “Praesent at dui et enim dapibus malesuada. Trabalhar com essa equipe criativa é o que torna tudo possível.”
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 <strong>Gooper</strong>. Todos os direitos reservados.</p>
+      <p class="footer-links">
+        <a href="#historia">História</a> |
+        <a href="#personagens">Personagens</a> |
+        <a href="#como-jogar">Como Jogar</a> |
+        <a href="#sobre-nos">Sobre</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
